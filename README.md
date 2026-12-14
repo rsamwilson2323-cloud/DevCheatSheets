@@ -1,102 +1,150 @@
 # 🚀 DevCheatSheets – 125+ Shortcut Keys & Commands Cheat Sheets
 
-A comprehensive collection of **125+ shortcut keys and command cheat sheets**, organized in one place for developers, students and IT enthusiasts.
+A comprehensive collection of **125+ shortcut keys, commands and quick-reference cheat sheets** for developers, students and IT enthusiasts.
 
-All 125 cheat sheets are provided as individual, editable and print-ready **Microsoft Word (.docx)** files, covering programming, web development, AI/ML, databases, cybersecurity, DevOps, cloud computing, operating systems, design and productivity tools.
+Explore programming languages, web technologies, frameworks, databases, AI/ML libraries, cybersecurity, networking, DevOps, cloud platforms, operating systems, IDEs, productivity tools and design software.
+
+Every cheat sheet is provided as an editable **Microsoft Word (.docx)** document with organized sections and easy-to-understand reference tables.
 
 ![Cheat Sheets](https://img.shields.io/badge/Cheat%20Sheets-125%2B-blue)
 ![Format](https://img.shields.io/badge/Format-DOCX-2B579A)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen)
+![Contributions](https://img.shields.io/badge/PRs-Welcome-brightgreen)
 
 ---
 
 ## 📦 What's Inside
 
-**125+ individual Word documents in one repository.**
+- **125+ individual cheat sheets**
+- All documents available in one repository.
+- Editable Microsoft Word format.
+- Keyboard shortcuts, terminal commands, programming references and technical guides.
+- Organized sections for easy learning and quick access.
 
-| Category | Topics |
-|---|---|
-| Programming Languages | C, C++, Java, Python, JavaScript, TypeScript, Go, Rust, Kotlin, PHP, Dart |
-| Web Development | HTML, CSS, React, Angular, Vue, Next.js, Tailwind, Bootstrap |
-| Backend & Frameworks | Django, Flask, FastAPI, Streamlit, Spring Boot, Firebase |
-| Databases | SQL, MySQL, PostgreSQL, SQLite, MongoDB, Redis |
-| AI / ML / Data Science | NumPy, Pandas, OpenCV, PyTorch, TensorFlow, Scikit-learn, MediaPipe |
-| IoT & Embedded | Arduino, Raspberry Pi, ESP32, MicroPython, MQTT |
-| Cybersecurity & Networking | Kali Linux, Nmap, Wireshark, SSH, OpenSSL, Networking |
-| DevOps & Cloud | Git, GitHub CLI, Docker, Kubernetes, Terraform, AWS, Azure |
-| Operating Systems | Windows, Linux, macOS, PowerShell, CMD, Android ADB |
-| Editors & IDEs | VS Code, Vim, PyCharm, IntelliJ IDEA, Android Studio |
-| Office & Productivity | Excel, Word, PowerPoint, Power BI, Google Workspace, Notion |
-| Design & Media | AutoCAD, Blender, Unity, Photoshop, Figma, Premiere Pro |
-| CS Fundamentals | DSA, Big-O, Number Systems, Logic Gates, Unicode |
+---
+
+## 🗂️ Topics Covered
+
+### 💻 Programming Languages
+C, C++, C#, Java, Java Collections & Streams, Python, Python String/List/Dictionary Methods, JavaScript, TypeScript, Go, Rust, Kotlin, PHP, Dart & Flutter.
+
+### 🌐 Web Development
+HTML, CSS, Bootstrap, Tailwind CSS, Sass & SCSS, Emmet, jQuery, React JS, Angular, Vue JS, Next.js, GraphQL, Regex, Socket.IO and Node.js.
+
+### ⚙️ Backend & Frameworks
+Django, Flask, FastAPI, Streamlit, Spring Boot and Firebase CLI & SDK.
+
+### 🗄️ Databases
+SQL, Advanced SQL Joins & Window Functions, MySQL, PostgreSQL, SQLite, MongoDB and Redis.
+
+### 🤖 AI, ML & Data Science
+NumPy, Pandas, Matplotlib & Seaborn, Scikit-learn, TensorFlow & Keras, PyTorch, OpenCV, MediaPipe, Hugging Face Transformers, Ollama, Machine Learning Formulas & Terms and Jupyter Notebook.
+
+### 🔌 IoT & Embedded Systems
+Arduino, ESP32 & MicroPython, Raspberry Pi and MQTT & IoT Protocols.
+
+### 🔐 Cybersecurity & Networking
+Kali Linux, Nmap, Wireshark, SSH & OpenSSL, Linux Permissions & Firewall Commands, Networking Commands, Network Ports & Protocols and HTTP Status Codes.
+
+### ☁️ DevOps & Cloud Computing
+Git, GitHub CLI, Docker, Dockerfile & Docker Compose, Kubernetes, Terraform, Ansible, Nginx, ngrok, AWS, Microsoft Azure, cron & systemd, curl, tmux and Bash Scripting.
+
+### 🖥️ Operating Systems & Terminals
+Windows, Windows Run Commands, Windows CMD, Windows PowerShell, Linux, Linux Permissions, macOS and Android ADB.
+
+### 🧰 Editors, IDEs & Development Tools
+Visual Studio Code, Vim, IntelliJ IDEA, Android Studio, PyCharm, npm & Yarn, pip & Virtual Environments, Pytest & Unittest, Selenium and Python Requests & BeautifulSoup.
+
+### 📊 Office & Productivity
+Microsoft Excel Shortcuts, Excel Formulas & Functions, Microsoft Word, PowerPoint, Power BI, Tally ERP, Google Docs & Sheets, Gmail & Outlook, Slack, Discord, Notion, Zoom, Microsoft Teams and Google Meet.
+
+### 🎨 Design, Graphics & Multimedia
+AutoCAD, Blender, Unity, Figma, Photoshop, Premiere Pro, FFmpeg and LaTeX.
+
+### 📚 Computer Science Fundamentals
+Big-O Notation, Data Structures & Algorithms, Number Systems, Logic Gates, Unicode Symbols and Emoji Codes.
+
+### 🔎 Browser & Search References
+Google Chrome Shortcuts, Google Power Search Commands and YouTube Shortcuts.
 
 ---
 
 ## ✨ Features
 
-- 📄 125+ individual `.docx` cheat sheets.
-- 📋 Easy-to-understand Shortcut / Command → Description tables.
-- 🧩 Emoji-based section headings.
-- 🖨️ A4-friendly, print-ready formatting.
-- ✏️ Fully editable Word documents.
-- 🔍 Quickly find information using `Ctrl + F`.
-- 📚 Wide coverage of programming and IT technologies.
+- 📄 **125+ Word Documents:** Individual reference sheets for different technologies.
+- 📋 **Quick Reference Tables:** Shortcuts and commands with descriptions.
+- 🧩 **Organized Sections:** Easy-to-navigate topic headings.
+- 🖨️ **Print-Friendly:** Suitable for learning and offline reference.
+- ✏️ **Fully Editable:** Add your own notes and customize the documents.
+- 🔍 **Easy Searching:** Use `Ctrl + F` to find specific information.
+- 📚 **Wide Coverage:** From programming fundamentals to AI/ML and DevOps.
 
 ---
 
 ## 📥 How to Use
 
-1. Click **Code → Download ZIP** to download the complete collection.
-2. Extract the ZIP file.
-3. Open any `.docx` document using Microsoft Word, Google Docs or LibreOffice.
-4. Use `Ctrl + F` to search for a specific command or shortcut.
-5. Print your frequently used cheat sheets for quick reference.
+### Download the Collection
 
-### Clone Repository
+1. Visit this GitHub repository.
+2. Click **Code → Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open any `.docx` file.
+5. Search, edit or print the cheat sheet whenever needed.
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/rsamwilson2323-cloud/DevCheatSheets.git
 ```
 
+```bash
+cd DevCheatSheets
+```
+
+### Supported Applications
+
+- Microsoft Word
+- Google Docs
+- LibreOffice Writer
+
 ---
 
 ## 🎯 Who Is This For?
 
-- Software Developers
-- College Students
-- AI & ML Enthusiasts
-- Web Developers
-- Cybersecurity Learners
-- DevOps Engineers
-- IT Professionals
-- Beginners exploring technology
+- 👨‍💻 Software Developers
+- 🎓 College Students
+- 🤖 AI & ML Enthusiasts
+- 🌐 Web Developers
+- 🔐 Cybersecurity Learners
+- ☁️ DevOps & Cloud Learners
+- 🖥️ IT Professionals
+- 🚀 Technology Beginners
 
 ---
 
 ## 🤝 Contributions
 
-Contributions are welcome!
+Contributions and improvements are welcome!
 
-1. Fork the repository.
-2. Add or improve a cheat sheet.
-3. Maintain the existing document style.
-4. Submit a Pull Request.
+1. Fork this repository.
+2. Add a new cheat sheet or improve an existing one.
+3. Maintain the existing document format.
+4. Submit a Pull Request with a description of your changes.
 
 ---
 
 ## ⚠️ Disclaimer
 
 - Commands and shortcuts may vary depending on software versions and operating systems.
-- Always verify critical commands with official documentation.
-- Cybersecurity tools must only be used on systems and networks you own or have permission to test.
+- Always verify critical commands using official documentation.
+- Cybersecurity tools should only be used on systems and networks you own or have explicit permission to test.
 - This collection is intended for educational and reference purposes.
 
 ---
 
 ## 📜 License
 
-Released under the **MIT License**. Free to use, share and modify with attribution.
+This project is released under the **MIT License**. You are free to use, share and modify it with appropriate attribution.
 
 ---
 
@@ -110,6 +158,6 @@ LinkedIn: [Sam Wilson](https://www.linkedin.com/in/sam-wilson-14b554385/)
 
 ---
 
-⭐ If this collection helps you, give the repository a star!
+⭐ **If you find this collection useful, please consider giving this repository a STAR!**
 
-**Learn Faster. Code Smarter. Build Better.** 🚀
+*Learn Faster. Code Smarter. Build Better.* 🚀
